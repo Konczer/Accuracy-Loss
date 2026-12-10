@@ -27,14 +27,14 @@ The functional form is motivated by a simple toy model with the following causal
   <img src="img/causal_graph.svg" alt="Toy-model causal graph" width="300">
 </p>
 
-This toy model motivates the proposed accuracy–loss relationship; for the derivation and further details, see the [PDF](https://raw.githubusercontent.com/Konczer/Accuracy-Loss/main/pdf/Accuracy_and_Loss-6.pdf).
+This toy model motivates the proposed accuracy–loss relationship; for the derivation and further details, see the [PDF](https://raw.githubusercontent.com/Konczer/Accuracy-Loss/main/pdf/Accuracy_and_Loss.pdf).
 
 ## Components
 
-- [Accuracy and Loss — PDF](https://github.com/Konczer/Accuracy-Loss/blob/main/pdf/Accuracy_and_Loss-6.pdf) ([raw PDF](https://raw.githubusercontent.com/Konczer/Accuracy-Loss/main/pdf/Accuracy_and_Loss-6.pdf))
+- [Accuracy and Loss — PDF](https://github.com/Konczer/Accuracy-Loss/blob/main/pdf/Accuracy_and_Loss-6.pdf) ([raw PDF](https://raw.githubusercontent.com/Konczer/Accuracy-Loss/main/pdf/Accuracy_and_Loss.pdf))
+- [Jupyter: Accuracy–Loss Prototype](https://github.com/Konczer/Accuracy-Loss/blob/main/JupyterNotebook/AccuracyLossPrototype.ipynb)
 - [Mathematica: Extract Accuracy–Loss Data](https://github.com/Konczer/Accuracy-Loss/blob/main/WLNotebooks/ExtractAccuracyLossData.nb)
 - [Mathematica: Accuracy–Loss Prototype](https://github.com/Konczer/Accuracy-Loss/blob/main/WLNotebooks/AccuracyLossPrototype.nb)
-- [Jupyter: Accuracy–Loss Prototype](https://github.com/Konczer/Accuracy-Loss/blob/main/JupyterNotebook/AccuracyLossPrototype.ipynb)
 - `csv/GSM8K_accuracy_loss.csv` — digitized GSM8K accuracy–loss data.
 
 The empirical example is based on data from [Du et al., *Understanding Emergent Abilities of Language Models from the Loss Perspective*](https://arxiv.org/abs/2403.15796).
