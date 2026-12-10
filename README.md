@@ -31,7 +31,7 @@ This toy model motivates the proposed accuracy–loss relationship; for the deri
 
 ## Components
 
-- [Accuracy and Loss — PDF](https://github.com/Konczer/Accuracy-Loss/blob/main/pdf/Accuracy_and_Loss-6.pdf) ([raw PDF](https://raw.githubusercontent.com/Konczer/Accuracy-Loss/main/pdf/Accuracy_and_Loss.pdf))
+- [Accuracy and Loss — PDF](https://github.com/Konczer/Accuracy-Loss/blob/main/pdf/Accuracy_and_Loss.pdf) ([raw PDF](https://raw.githubusercontent.com/Konczer/Accuracy-Loss/main/pdf/Accuracy_and_Loss.pdf))
 - [Jupyter: Accuracy–Loss Prototype](https://github.com/Konczer/Accuracy-Loss/blob/main/JupyterNotebook/AccuracyLossPrototype.ipynb)
 - [Mathematica: Extract Accuracy–Loss Data](https://github.com/Konczer/Accuracy-Loss/blob/main/WLNotebooks/ExtractAccuracyLossData.nb)
 - [Mathematica: Accuracy–Loss Prototype](https://github.com/Konczer/Accuracy-Loss/blob/main/WLNotebooks/AccuracyLossPrototype.nb)
